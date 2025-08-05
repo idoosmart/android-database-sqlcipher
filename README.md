@@ -141,6 +141,12 @@ In order to build `android-database-sqlcipher` from source you will need both th
 
 To complete the `make` command, the `ANDROID_NDK_HOME` environment variable must be defined which should point to your NDK root. Once you have cloned the repo, change directory into the root of the repository and run the following commands:
 
+#### Prepare sources
+根据原库的v4.5.4发布时间，下载对应版本
+```
+git clone git@github.com:openssl/openssl.git -b openssl-3.1.0
+git clone git@github.com:sqlcipher/sqlcipher.git -b v4.5.4
+
 ```
 SQLCIPHER_ROOT=/some/path/to/sqlcipher-folder \
 OPENSSL_ROOT=/some/path/to/openssl-folder \
